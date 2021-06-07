@@ -1,4 +1,4 @@
-This Process requires linux machine with systemd running and able to chroot
+This Process requires a Linux machine with systemd running and able to chroot
 
 # In Your Linux machine
 ```bash
@@ -16,7 +16,8 @@ sudo chroot hippo
 ```bash
 source ~/.bashrc
 source ~/etc/profile
-
+# Update apt indexes
+apt update
 # Stage 1 : Resolv dialog error
 apt install apt-utils readline-common perl dialog -y
 # Stage 2 : unminimize ubuntu fs
