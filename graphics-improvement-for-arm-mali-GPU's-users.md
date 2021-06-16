@@ -28,8 +28,9 @@ we are going to use `mesa -> panforst` gallium driver which makes a llvmpipe to 
 
 The Panfrost driver stack includes a non-conformant OpenGL ES implementation for Arm Mali GPUs based on the Midgard and Bifrost microarchitectures
 <hr>
+<h1 align=center> This steps has to be done in a proot-environment <h1>
 
-# 1 building and installing
+## 1 building and installing
 ### 1.1 Getting mesa from Github
 ```bash
 apt install git -y
@@ -85,5 +86,5 @@ echo "export LD_LIBRARY_PATH=/lib/aarch64-linux-gnu/" >> ~/.bashrc
 ```
 Now you can start your vnc with llvmpiped and experience some smooth feel
 
-# Chat
+## Chat
 I usually available in gitter and Github discussions but mostly in [discord](https://discord.gg/FKRfejhSn5)
