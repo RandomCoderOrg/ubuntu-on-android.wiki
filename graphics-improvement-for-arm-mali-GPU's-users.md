@@ -23,6 +23,7 @@ You can check your's GPU model in apps like aid64-> Display -> GPU Renderer
 
 we are going to use `mesa -> panforst` gallium driver which makes a llvmpipe to actual GPU
 - About [penforst](https://docs.mesa3d.org/drivers/panfrost.html)
+
 The Panfrost driver stack includes a non-conformant OpenGL ES implementation for Arm Mali GPUs based on the Midgard and Bifrost microarchitectures
 <hr>
 
