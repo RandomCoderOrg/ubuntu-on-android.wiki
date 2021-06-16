@@ -1,6 +1,8 @@
 this is a guide to compile graphic drivers in your termux with ubuntu-on-android
 
 - You can improve graphic up to a good extend than the normal proot environment
+- See the results
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/aJhV7K80OvQ/0.jpg)](https://www.youtube.com/watch?v=aJhV7K80OvQ)
  # Requirements
 - termux app with proot and Linux installed (recommended [ubuntu-on-android](https://github.com/RandomCoderOrg/ubuntu-on-android))
 - No root required
