@@ -34,7 +34,7 @@ The Panfrost driver stack includes a non-conformant OpenGL ES implementation for
 ### 1.1 Getting mesa from Github
 ```bash
 apt install git -y
-git clone https://github.com/mesa3d/mesa
+git clone https://gitlab.freedesktop.org/mesa/mesa.git
 ```
 ### 1.2 setting up build dependencies
 edit apt sources `/etc/apt/sources.list` and append `deb-src http://ports.ubuntu.com/ubuntu-ports/ hirsute main restricted` and save the file
