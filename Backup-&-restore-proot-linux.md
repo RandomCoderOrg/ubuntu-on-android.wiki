@@ -3,6 +3,10 @@ Here a handy alternate method to tarball your Linux. for the people who are faci
 <hr>
 
 # Backup
+- Give termux to write into internal storage
+```bash
+termux-setup-storage
+```
 - launch your linux
 ```bash
 proot-distro launch <distro_name> 
