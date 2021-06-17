@@ -31,7 +31,7 @@ here
 - - That's all now wait until the process gets finished and you have your backup
 
 # Restore
-Resorting backup include to check for some things to check
+Resorting backup include checking for some things to check
 Here are they
 1. You need to make sure `proot-distro` is installed
 2. check if the distro plugin of your specific distribution exists
@@ -41,7 +41,7 @@ Here are they
 
 if you done checking them, then its time to restore
 ```bash
-proot --link2symlink tar -xvpzf /sdcard/hippo.tar.gz /data/data/com.termux/files/usr/var/lib/proot-distro/installed-rootfs/hippo
+proot --link2symlink tar -xvpzf /sdcard/hippo.tar.gz -C /data/data/com.termux/files/usr/var/lib/proot-distro/installed-rootfs/hippo
 ```
 
 
