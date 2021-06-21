@@ -1,4 +1,4 @@
-Here a handy alternate method to tarball your Linux. for the people who are facing file permission errors after proot-distro backup and restore
+Here a handy alternate method to tarball your proot Linux.
 > requires running prooted Linux with tar
 <hr>
 
