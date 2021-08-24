@@ -1,0 +1,1 @@
+JUMP to https://github.com/RandomCoderOrg/ubuntu-on-android#installation
