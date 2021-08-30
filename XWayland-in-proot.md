@@ -1,5 +1,3 @@
-# Xwayland In proot
-
 > Termux:Xwayland app for termux is a project left by termux before release. and a fork of it is under development. as lot of it is old and less polished you may observe a lot of bugs and may experience app crashes  
 active maintainer: [https://github.com/suhan-paradkar](https://github.com/suhan-paradkar)
 
