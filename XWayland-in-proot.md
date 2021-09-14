@@ -1,6 +1,3 @@
-> Termux:Xwayland app for termux is a project left by termux before release. and a fork of it is under development. as lot of it is old and less polished you may observe a lot of bugs and may experience app crashes  
-active maintainer: [https://github.com/suhan-paradkar](https://github.com/suhan-paradkar)
-
 ## Setting up apps & dependencies
 
 ### Setting up termux
@@ -22,7 +19,8 @@ pkg in ./libwayland-protocols_1.17-4_$(dpkg --print-architecture).deb ./libwayla
 
 ### Setting up Termux:Xwayalnd app
 
-for now, this app is available here [https://github.com/suhan-paradkar/termux-wayland/releases](https://github.com/suhan-paradkar/termux-wayland/releases)  
+for now, this app is available here https://github.com/termux/termux-x11/actions 
+
 so download and install it
 
 ## Using Termux:Xwayland to run `proot-distro` Linux
