@@ -7,6 +7,7 @@ Official f-droid termux may not work for this so get termux from [https://github
 after install do some updates and installations  
 Just copy the code below in termux and done!
 
+<!--
 ```bash
 pkg install x11-repo wget -y
 wget https://github.com/suhan-paradkar/xwayland4tewmux/releases/download/xwayland/libwayland-protocols_1.17-4_$(dpkg --print-architecture).deb
@@ -14,7 +15,12 @@ wget https://github.com/suhan-paradkar/xwayland4tewmux/releases/download/xwaylan
 wget https://github.com/suhan-paradkar/xwayland4tewmux/releases/download/xwayland/xwayland_1.20.5-6_$(dpkg --print-architecture).deb
 pkg in ./libwayland-protocols_1.17-4_$(dpkg --print-architecture).deb ./libwayland_1.19.0_$(dpkg --print-architecture).deb ./xwayland_1.20.5-6_$(dpkg --print-architecture).deb
 ```
+-->
 
+```bash
+pkg install x11-repo -y
+pkg install xwayland
+```
 > Setting termux is done ✌️
 
 ### Setting up Termux:Xwayalnd app
@@ -62,6 +68,8 @@ That's all now if you open minimized Xwayland:Termux app you see xfce4 running
 
 
 ## Further sources
+
+https://github.com/termux/termux-x11
 
 https://github.com/suhan-paradkar/termux-wayland/wiki/Launching-GUI-applications
 
