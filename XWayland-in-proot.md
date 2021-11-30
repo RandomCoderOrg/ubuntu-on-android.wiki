@@ -66,19 +66,7 @@ Xwayland :0
     dbus-launch --exit-with-session startxfce4
     ```
 
-export DISPLAY value to :0
-
-- - ```bash
-    export DISPLAY=:0
-    ```
-
-then invoke your de start script. for xfce4 it is startxfce4 and others may differ
-
-- - ```bash
-     startxfce4
-     ```
-
-That's all now if you open minimized Xwayland:Termux app you see xfce4 running
+That's all now if you open minimized Termux:x11 app you see xfce4 running
 
 
 ## Further sources
