@@ -75,10 +75,7 @@ That's all now if you open minimized Termux:x11 app you see xfce4 running
 > Official termux-x11 repo
 
 > https://github.com/wayland-project/wayland
-> Official wayland sources
-
-> https://at.projects.genivi.org/wiki/display/DIRO/Wayland+Application+on+Android
-> Docs Wayland implementation in android 
+> Official Wayland sources
 
 
   
