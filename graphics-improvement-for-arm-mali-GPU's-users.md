@@ -1,0 +1,1 @@
+Where is the support for mali gpu?
